@@ -29,7 +29,7 @@ export default function AuthModal({ open, onClose, onAuthenticated }: Props) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: mode,
-          email: email || 'analyst@vanguardquant.ai',
+          email: email || 'analyst@quant5.ai',
           name: mode === 'signup' ? name || 'Quant Strategist' : name || undefined,
           role: 'Portfolio Strategist',
         }),
@@ -52,7 +52,7 @@ export default function AuthModal({ open, onClose, onAuthenticated }: Props) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           action: 'login',
-          email: 'alex.mercer@vanguardquant.ai',
+          email: 'alex.mercer@quant5.ai',
           name: 'Alex Mercer',
           role: 'Lead Quant Analyst',
         }),
@@ -91,7 +91,7 @@ export default function AuthModal({ open, onClose, onAuthenticated }: Props) {
                 </div>
                 <div>
                   <h2 className="text-lg font-bold tracking-tight">
-                    {mode === 'login' ? 'Sign in to Vanguard' : 'Create Quant Account'}
+                    {mode === 'login' ? 'Sign in to Quant 5' : 'Create Quant 5 Account'}
                   </h2>
                   <p className="text-xs text-[var(--text-secondary)]">
                     Institutional 5-Factor Trading Terminal
@@ -136,7 +136,7 @@ export default function AuthModal({ open, onClose, onAuthenticated }: Props) {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="analyst@vanguardquant.ai"
+                    placeholder="analyst@quant5.ai"
                     className="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[var(--bg-elevated)] border border-[var(--border-subtle)] focus:outline-none focus:ring-2 focus:ring-pink-500/50"
                   />
                 </div>

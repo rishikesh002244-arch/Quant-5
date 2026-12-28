@@ -201,7 +201,7 @@ export default function QuantTerminal() {
   };
 
   const copyHackathonReport = () => {
-    const md = `# Vanguard 5-Factor Quant Terminal — Hackathon Submission
+    const md = `# Quant 5 — Hackathon Submission
 **Ticker:** ${ticker} (${bars.length} trading days, 75% In-Sample / 25% Unseen Out-of-Sample)
 **Net Return:** ${backtest.metrics.totalReturnPct}% ($${backtest.metrics.totalReturnDollar.toLocaleString()})
 **Out-of-Sample Return:** ${backtest.metrics.outOfSampleReturnPct}%
@@ -229,7 +229,7 @@ ${aiLog}`;
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="font-bold text-base sm:text-lg tracking-tight">Vanguard 5-Factor</h1>
+                <h1 className="font-bold text-base sm:text-lg tracking-tight">Quant 5</h1>
                 <span className="hidden md:inline-flex px-2 py-0.5 text-[10px] font-mono uppercase tracking-wider rounded-full bg-emerald-500/15 text-emerald-500 border border-emerald-500/30">
                   Quant Terminal
                 </span>
@@ -999,7 +999,7 @@ ${aiLog}`;
                 <div className="p-4 rounded-xl bg-[var(--bg-elevated)] border border-[var(--border-subtle)] space-y-2">
                   <h3 className="font-bold text-sm">1. System Design & Factor Selection</h3>
                   <p className="text-[var(--text-secondary)]">
-                    The Vanguard 5-Factor Quant Terminal combines four orthogonal technical/regime factors
+                    The Quant 5 terminal combines four orthogonal technical/regime factors
                     (20/50 EMA Trend, 14-Day RSI Mean Reversion, Volume/20MA Conviction, 14-Day ATR% Volatility)
                     with a custom 5th factor: Gemini-grounded YouTube & News Media/PR Presence.
                   </p>

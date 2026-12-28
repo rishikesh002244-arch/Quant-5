@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Vanguard 5-Factor Quant Terminal | Dumroo.ai',
+  title: 'Quant 5 | Dumroo.ai',
   description: 'Institutional 5-Factor Trading Decision System with Gemini PR Intelligence',
 };
 
